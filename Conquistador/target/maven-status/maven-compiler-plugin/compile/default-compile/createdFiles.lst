@@ -1,0 +1,10 @@
+model\Colony.class
+app\GameTile.class
+app\Main.class
+dao\ColonyDAO.class
+model\Building.class
+dao\BuildingDAO.class
+module-info.class
+dao\DatabaseHelper.class
+dao\UserDAO.class
+model\User.class
